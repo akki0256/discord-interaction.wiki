@@ -1,0 +1,1 @@
+* [Home](https://github.com/akki0256/discord-interaction/wiki/Discord-Interaction)
